@@ -1,0 +1,8 @@
+ACTUALIZACIÓN DE IMÁGENES — 11/08/2026
+
+Las imágenes indicadas por el cliente fueron recompuestas para catálogo web:
+- Se recortó el lienzo transparente sobrante para que la botella use más píxeles reales.
+- Se normalizaron a 640x640 WebP para mantener una buena nitidez en tarjeta y ficha sin aumentar demasiado el peso.
+- Se aplicó un enfoque leve posterior al reescalado.
+- Cuando fue posible se sustituyó la fuente por una foto de producto de mayor resolución (Hawas Malibu, Hawas Tropical, Rayhaan Ocean Rush, Rayhaan Pacific, CDN Precieux y Aventus Absolu).
+- No se alteró la imagen de perfumes que el cliente no señaló como problemáticos.
